@@ -1,0 +1,48 @@
+body {
+  display: flex;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+}
+
+.left-panel {
+  width: 30%; /* adjust width as needed */
+  overflow-y: auto; /* add scroll if context exceeds height */
+  padding: 20px;
+  background-color: #f1f1f1;
+}
+
+.right-panel {
+  width: 70%; /* adjust width as needed */
+  flex-grow: 1;
+  padding: 40px;
+}
+
+.thumbnail-list a {
+  display: block;
+  margin-bottom: 15px;
+  text-decoration: none;
+  color: black;
+}
+
+.thumbnail-list img {
+  width: 100%; /* make images responsive within the left panel */
+  height: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.thumbnail-list span {
+  display: block;
+  text-align: center;
+  margin-top: 5px;
+}
+
+#content-frame {
+  width: 80%;
+  height: 80%;
+}

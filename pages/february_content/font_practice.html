@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/styles/reset.css" />
+    <link rel="stylesheet" href="/pages/february_content/font_practice.css">
+    <title>Split Screen Display</title>
+  </head>
+  <body>
+    <div class="container">
+    <!-- Left panel: Thumbnails/Links -->
+ <div class="left-panel">
+    <h2>Pages</h2>
+    <div class="thumbnail-list">
+        <!-- Links with thumbnails -->
+         <a href="page1.html" onclick="changeContent('page1.html'); return false;"">
+            <img src="/pages/february_content/code_this.png" alt="Page 1 Thumbnail" srcset="">
+            <span>Page 1</span>
+        </a>
+        <a href="page2.html" onclick="changeContent('page2.html'); return false;"">
+            <img src="/pages/february_content/flyingyacht43.jpeg" alt="Page 2 Thumbnail" srcset="">
+            <span>Page 2</span>
+        </a>
+        <!-- Add more links as needed -->
+    </div>
+ </div>
+<!-- Right Panel: Full-size Display -->
+ <div class="right-panel">
+  <!-- Iframe to load content -->
+   <iframe id="content-frame" src="" frameborder="0"></iframe>
+ </div>
+
+
+    </div>
+    <script src="/pages/february_content/font-practice.js"></script>
+  </body>
+</html>
